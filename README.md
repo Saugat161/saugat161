@@ -1,6 +1,7 @@
+ 
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Saugat Ghimire, developer, designer and creator" />
+<img src="./hero.svg" width="100%" alt="Saugat Ghimire, developer, designer and creator" />
 
 <br/><br/>
 
@@ -23,11 +24,11 @@ I’m a developer who likes creating digital experiences that bring together **t
 
 ## Featured projects
 
-<a href="https://football-iq-hub.vercel.app/"><img src="./assets/football-iq.svg" width="100%" alt="Explore Football IQ" /></a>
+<a href="https://football-iq-hub.vercel.app/"><img src="./football-iq.svg" width="100%" alt="Explore Football IQ" /></a>
 
 <br/><br/>
 
-<img src="./assets/techstack.svg" width="100%" alt="TechStack Tools, in development" />
+<img src="./techstack.svg" width="100%" alt="TechStack Tools, in development" />
 
 ## Toolbox
 
