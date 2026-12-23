@@ -47,7 +47,7 @@ I’m a developer who likes creating digital experiences that bring together **t
 
 <img src="https://streak-stats.demolab.com?user=saugat161&theme=transparent&hide_border=true&ring=38D6B0&fire=91ED5B&currStreakLabel=38D6B0" width="70%" alt="Contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saugat161&theme=github-compact&hide_border=true&area=true&color=38d6b0&line=0d9488&point=91ed5b" width="100%" alt="Activity graph" />
+<img src="https://ghchart.rshah.org/0d9488/saugat161" width="100%" alt="GitHub contribution graph" />
 
 <img src="https://raw.githubusercontent.com/saugat161/saugat161/output/snake.svg" width="100%" alt="Snake eating my contributions" />
 
